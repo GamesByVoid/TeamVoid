@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-labelledby="title desc">
+  <title id="title">Stylised black hole</title>
+  <desc id="desc">A dark event horizon encircled by a bright, tilted accretion ring.</desc>
+  <defs>
+    <radialGradient id="event-horizon" cx="48%" cy="45%" r="56%">
+      <stop offset="0" stop-color="#050609"/>
+      <stop offset=".63" stop-color="#0a0b10"/>
+      <stop offset=".84" stop-color="#22252a"/>
+      <stop offset="1" stop-color="#050609"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="0" y1=".5" x2="1" y2=".5">
+      <stop offset="0" stop-color="#fffdf3" stop-opacity=".04"/>
+      <stop offset=".14" stop-color="#fffdf3" stop-opacity=".9"/>
+      <stop offset=".5" stop-color="#fffdf3"/>
+      <stop offset=".86" stop-color="#fffdf3" stop-opacity=".88"/>
+      <stop offset="1" stop-color="#fffdf3" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-45%" y="-80%" width="190%" height="260%"><feGaussianBlur stdDeviation="5"/></filter>
+  </defs>
+  <ellipse cx="160" cy="160" rx="88" ry="91" fill="#050609" opacity=".2" filter="url(#glow)"/>
+  <circle cx="160" cy="160" r="83" fill="url(#event-horizon)"/>
+  <ellipse cx="160" cy="160" rx="91" ry="95" fill="none" stroke="#fffdf3" stroke-width="13" opacity=".94"/>
+  <path d="M22 205C76 187 108 169 145 149C190 125 239 105 299 94" fill="none" stroke="#fffdf3" stroke-width="24" stroke-linecap="round" opacity=".28" filter="url(#glow)"/>
+  <path d="M15 204C75 185 107 169 146 149C193 125 239 105 306 93" fill="none" stroke="url(#ring)" stroke-width="12" stroke-linecap="round"/>
+  <path d="M15 204C75 185 107 169 146 149C193 125 239 105 306 93" fill="none" stroke="#fffdf3" stroke-width="3" stroke-linecap="round"/>
+  <path d="M42 215C83 198 112 180 149 159C186 138 219 120 272 105" fill="none" stroke="#fffdf3" stroke-width="2" stroke-linecap="round" opacity=".55"/>
+</svg>
